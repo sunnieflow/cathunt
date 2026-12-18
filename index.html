@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- © 2026 일문일도 · 무단 복제·재배포 금지 -->
 <html lang="en">
 <head>
 <meta name="msvalidate.01" content="E8E0384C6370B0AD0B6B3BF90E641D1B" />
@@ -96,6 +97,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 .gbtn-main:active{transform:scale(.96)}
 #install-btn{display:none;align-items:center;gap:8px;background:rgba(127,119,221,0.18);border:1px solid rgba(127,119,221,0.45);border-radius:20px;color:#b8b0ff;font-size:clamp(11px,2.8vw,13px);padding:7px 18px;cursor:pointer;margin-top:10px;font-weight:600;transition:background 0.2s}
 #install-btn:active{background:rgba(127,119,221,0.35)}
+.cr{margin-top:10px;text-align:center;font-size:11px;color:rgba(150,150,150,.8);line-height:1.5}
 </style>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
@@ -163,6 +165,7 @@ window.getTopScores = async function() {
     <button id="install-btn" onclick="triggerInstall()">📲 Add to Home Screen</button>
     <button id="share-btn" onclick="copyShareLink()" style="margin-top:16px;background:rgba(127,119,221,0.18);border:1px solid rgba(127,119,221,0.45);border-radius:20px;color:#b8b0ff;font-size:clamp(11px,2.8vw,13px);padding:7px 18px;cursor:pointer;font-weight:600;">🔗 링크 복사해서 공유하기</button>
     <div id="share-msg" style="font-size:12px;color:#fac775;min-height:16px;margin-top:4px;"></div>
+    <div class="cr">© 2026 일문일도 · 무단 복제·재배포 금지</div>
   </div>
 </div>
 <script>
@@ -685,7 +688,7 @@ function endGame(){
     '<input id="nick-input" type="text" maxlength="10" placeholder="'+nickPlaceholder+'" value="'+escapeAttr(localStorage.getItem('cathunt_nick')||'')+'" style="background:rgba(127,119,221,0.15);border:1px solid rgba(127,119,221,0.4);border-radius:12px;color:#fff;font-size:clamp(13px,3.5vw,16px);padding:10px 16px;text-align:center;width:200px;outline:none;margin-top:2px;">'+
     '<button class="gbtn gbtn-main" id="submitBtn" onclick="window.submitScore()" style="margin-top:6px;padding:10px 28px;font-size:clamp(12px,3.5vw,15px)">'+submitLabel+'</button>'+
     '<div id="rank-list" style="width:100%;max-width:280px;margin-top:10px;min-height:30px;text-align:center"></div>'+
-    '<button class="gbtn gbtn-main" onclick="startGame()" style="margin-top:8px">'+T('retry')+'</button>';
+    '<button class="gbtn gbtn-main" onclick="startGame()" style="margin-top:8px">'+T('retry')+'</button>'+'<div class="cr">© 2026 일문일도 · 무단 복제·재배포 금지</div>';
   ov.style.display='flex';
   function renderRanking(scores){
     const el=document.getElementById('rank-list');if(!el)return;
